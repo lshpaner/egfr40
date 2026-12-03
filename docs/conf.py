@@ -40,14 +40,19 @@ napoleon_numpy_docstring = True
 napoleon_google_docstring = False
 autodoc_member_order = "bysource"
 
-templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store", "jupyter_execute"]
 
 html_theme = "sphinx_rtd_theme"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_title = f"egfr40 {release}"
-html_theme_options = {"navigation_depth": 3, "collapse_navigation": False}
+html_show_sourcelink = False
+html_logo = "_static/egfr40_logo.svg"
+html_theme_options = {
+    "navigation_depth": 3,
+    "collapse_navigation": False,
+    "logo_only": True,
+}
 
 # copy buttons skip prompts and output markers
 copybutton_prompt_text = r">>> |\.\.\. |\$ "

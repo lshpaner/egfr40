@@ -1,0 +1,37 @@
+/* Wide display equations scroll inside their box instead of overflowing the page */
+div.math, .math {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* Sidebar header: pale tint of the logo blue (#1F6FB2) */
+.wy-side-nav-search,
+.wy-nav-top {
+    background-color: #F4F8FC;
+}
+
+/* Version text under the logo, in the logo blue */
+.wy-side-nav-search > div.version,
+.wy-side-nav-search .version {
+    color: #1F6FB2;
+}
+
+/* Sidebar logo: centered, sized to fit, not selectable, not draggable */
+.wy-side-nav-search img.logo {
+    display: block;
+    margin: 0 auto;
+    max-width: 85%;
+    padding: 6px 0 2px 0;
+    background: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+}
+
+/* Images that should not be clicked, dragged or saved */
+.no-click img {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
